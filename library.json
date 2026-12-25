@@ -53,6 +53,9 @@
       "files": ["main.c", "Makefile", "README.md"]
     }
   ],
+  "build": {
+    "includeDir": "src"
+  },
   "export": {
     "exclude": [
       "examples/*/.pio",
